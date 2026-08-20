@@ -4,7 +4,7 @@ Dev Confessions is an anonymous confession API for developers to share bugs, dea
 
 ## Live Deployment
 
-The application is configured for deployment platforms that provide a `PORT` environment variable. A verified public demo URL will be added here and to the pull request after the application is started and exposed.
+The verified public demo is available at https://3000-ijht42efkm8olqr1lnmhy-2f5d8a99.sg1.manus.computer. The endpoint is intentionally ephemeral for this sandbox session; a persistent deployment can use the same `PORT` and `DELETE_TOKEN` configuration.
 
 ## Endpoints
 
